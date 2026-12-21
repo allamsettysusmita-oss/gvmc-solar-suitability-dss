@@ -41,4 +41,9 @@ This model is a **ward-level screening tool** for ground-mounted solar PV suitab
 
 ## App Screenshots
 
-![GVMC Solar Suitability DSS Overview](images/app_overview.png)Screenshot (133).png, Screenshot (134).png, Screenshot (135).png
+![GVMC Solar Suitability DSS Overview](images/app_overview.png)
+![GVMC Solar Suitability DSS - View 1](images/Screenshot%20%28133%29.png)
+
+![GVMC Solar Suitability DSS - View 2](images/Screenshot%20%28134%29.png)
+
+![GVMC Solar Suitability DSS - View 3](images/Screenshot%20%28135%29.png)
