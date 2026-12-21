@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GVMC Visakhapatnam Solar Power Site Suitability DSS (2001–2026)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    header {
+      padding: 10px 18px;
+      background: #1e293b;
+      border-bottom: 1px solid #334155;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .title-block h1 {
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+    .title-block p {
+      font-size: 0.76rem;
+      color: #94a3b8;
+      margin-top: 2px;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid #475569;
+      color: #f8fafc;
+      background: #0f172a;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: #16a34a;
+      border-color: #16a34a;
+    }
+    .btn:hover { opacity: 0.88; }
+    main {
+      flex: 1;
+      display: flex;
+      min-height: 0;
+      background: #ffffff;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    footer {
+      padding: 6px 18px;
+      background: #1e293b;
+      border-top: 1px solid #334155;
+      color: #94a3b8;
+      font-size: 0.72rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="title-block">
+      <h1>GVMC Visakhapatnam Solar Power Site Suitability DSS (2001–2026)</h1>
+      <p>6-Factor AHP (0–1 Normalized) &bull; ERA5-Land &bull; SRTM &bull; MODIS (MCD12Q1, MOD11A2) &bull; GHSL</p>
+    </div>
+    <div class="actions">
+      <a class="btn" href="https://github.com/allamsettysusmita-oss/gvmc-solar-suitability-dss" target="_blank" rel="noopener">Source Code</a>
+      <a class="btn btn-primary" href="https://silver-binder-502416-p9.projects.earthengine.app/view/vizagsolarpower25years" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+    </div>
+  </header>
+
+  <main>
+    <iframe
+      src="https://silver-binder-502416-p9.projects.earthengine.app/view/vizagsolarpower25years"
+      title="GVMC Visakhapatnam Solar Suitability Earth Engine App"
+      loading="lazy"
+      allowfullscreen
+    ></iframe>
+  </main>
+
+  <footer>
+    <span>Screening Tool: Weighted AHP + 25-Yr OLS Trend (GVMC Ward Boundaries)</span>
+    <span>Blank map? Wait a moment or click &ldquo;Open Fullscreen &#8599;&rdquo; above.</span>
+  </footer>
+</body>
+</html>
